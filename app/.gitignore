@@ -1,1 +1,5 @@
 /build
+# Google Credentials
+client_secret*.json
+*.json
+!app/google-services.json   # se você usar este, mantenha
